@@ -1,4 +1,4 @@
-![雨夜书桌和睡着的小猫](./assets/banner.gif)
+![雨夜书桌和睡着的小猫](./assets/girl.png)
 
 ### 你好，我是 lost。
 
