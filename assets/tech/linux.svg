@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="75" height="26" viewBox="0 0 75 26" role="img" aria-label="Linux">
-  <rect x="0.5" y="0.5" width="74" height="25" rx="6" fill="#f8fafc" stroke="#64748b" stroke-opacity="0.28"/>
+  <rect x="0.5" y="0.5" width="74" height="25" rx="6" fill="#f8fafc"/>
   <g transform="translate(8,5)"><circle cx="8" cy="5.5" r="3" fill="#455a64"/><ellipse cx="8" cy="11.2" rx="4.2" ry="3.2" fill="#455a64"/><ellipse cx="8" cy="11.5" rx="2.2" ry="2" fill="#ffffff"/></g>
   <text x="28" y="17.2" fill="#334155" font-family="Segoe UI, -apple-system, Microsoft YaHei, sans-serif" font-size="12" font-weight="600">Linux</text>
 </svg>

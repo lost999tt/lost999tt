@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="96" height="26" viewBox="0 0 96 26" role="img" aria-label="Jupyter">
-  <rect x="0.5" y="0.5" width="95" height="25" rx="6" fill="#fff7ed" stroke="#fb923c" stroke-opacity="0.28"/>
+  <rect x="0.5" y="0.5" width="95" height="25" rx="6" fill="#fff7ed"/>
   <g transform="translate(8,5)"><ellipse cx="8" cy="8" rx="6" ry="3.2" fill="none" stroke="#f37626" stroke-width="1.7"/><circle cx="12.5" cy="3.5" r="1.4" fill="#757575"/><circle cx="3.5" cy="12.5" r="1.2" fill="#757575"/></g>
   <text x="29" y="17.2" fill="#9a3412" font-family="Segoe UI, -apple-system, Microsoft YaHei, sans-serif" font-size="12" font-weight="600">Jupyter</text>
 </svg>
