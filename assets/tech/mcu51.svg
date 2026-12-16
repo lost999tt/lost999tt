@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="102" height="26" viewBox="0 0 102 26" role="img" aria-label="51 单片机">
-  <rect x="0.5" y="0.5" width="101" height="25" rx="6" fill="#fefce8" stroke="#ca8a04" stroke-opacity="0.28"/>
-  <g transform="translate(8,5)"><rect x="4" y="4" width="8" height="8" rx="1.5" fill="#eab308" opacity=".28" stroke="#ca8a04" stroke-width="1.4"/><path d="M6 1.5v2.5M10 1.5v2.5M6 12v2.5M10 12v2.5M1.5 6h2.5M1.5 10h2.5M12 6h2.5M12 10h2.5" stroke="#a16207" stroke-width="1.3" stroke-linecap="round"/></g>
-  <text x="29" y="17.2" fill="#854d0e" font-family="Segoe UI, -apple-system, Microsoft YaHei, sans-serif" font-size="12" font-weight="600">51 单片机</text>
-</svg>

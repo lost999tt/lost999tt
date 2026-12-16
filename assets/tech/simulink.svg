@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="103" height="26" viewBox="0 0 103 26" role="img" aria-label="Simulink">
-  <rect x="0.5" y="0.5" width="102" height="25" rx="6" fill="#eff6ff" stroke="#3b82f6" stroke-opacity="0.28"/>
-  <g transform="translate(8,5)"><rect x="2" y="4" width="5" height="8" rx="1.2" fill="#1976d2"/><path d="M7 8h2.5" stroke="#1976d2" stroke-width="1.5"/><polygon points="9.5,4.2 14.5,8 9.5,11.8" fill="#ef6c00"/></g>
-  <text x="29" y="17.2" fill="#1d4ed8" font-family="Segoe UI, -apple-system, Microsoft YaHei, sans-serif" font-size="12" font-weight="600">Simulink</text>
-</svg>

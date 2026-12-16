@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="92" height="26" viewBox="0 0 92 26" role="img" aria-label="CAD 建模">
-  <rect x="0.5" y="0.5" width="91" height="25" rx="6" fill="#fdf2f8" stroke="#ec4899" stroke-opacity="0.28"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="26" viewBox="0 0 72 26" role="img" aria-label="CAD">
+  <rect x="0.5" y="0.5" width="71" height="25" rx="6" fill="#fdf2f8" stroke="#ec4899" stroke-opacity="0.28"/>
   <g transform="translate(8,5)"><path d="M8 1.8L13.5 5v6L8 14.2 2.5 11V5z" fill="#ec4899" opacity=".16" stroke="#db2777" stroke-width="1.4"/><path d="M8 8L13.5 5M8 8L2.5 5M8 8v6.2" stroke="#db2777" stroke-width="1.2"/></g>
-  <text x="28" y="17.2" fill="#9d174d" font-family="Segoe UI, -apple-system, Microsoft YaHei, sans-serif" font-size="12" font-weight="600">CAD 建模</text>
+  <text x="28" y="17.2" fill="#9d174d" font-family="Segoe UI, -apple-system, Microsoft YaHei, sans-serif" font-size="12" font-weight="600">CAD</text>
 </svg>

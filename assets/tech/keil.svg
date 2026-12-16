@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="65" height="26" viewBox="0 0 65 26" role="img" aria-label="Keil">
+ <rect x=".5" y=".5" width="64" height="25" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-opacity=".28"/>
+ <g transform="translate(8 5)" fill="#2563eb">
+ <path d="M5 1v14M8 1v14M11 1v14M1 5h14M1 8h14M1 11h14" stroke="#2563eb" stroke-width="1.4" stroke-linecap="round"/>
+ <rect x="2.5" y="2.5" width="11" height="11" rx="2"/>
+ <rect x="5" y="5" width="6" height="6" rx="1" fill="#eff6ff"/>
+ <rect x="6.5" y="6.5" width="3" height="3" rx=".5"/>
+</g>
+ <text x="29" y="17.2" fill="#1e40af" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">Keil</text></svg>

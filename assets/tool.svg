@@ -1,5 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="192" height="30" viewBox="0 0 192 30">
- <rect x="1" y="1" width="190" height="28" rx="4" fill="#91699d"/>
- <path fill="#404052" d="M5 1H96V29H5Q1 29 1 25V5Q1 1 5 1Z"/>
- <path transform="translate(10 6)" stroke="white" stroke-width="1.35" fill="none" stroke-linejoin="round" d="M2 7V2H7 M11 2H16V7 M16 11V16H11 M7 16H2V11 M6 6H12V12H6Z"/>
- <g fill="#fff" text-anchor="middle" font-size="13"><text x="61" y="20" font-family="Microsoft YaHei, sans-serif">标注工具</text><text x="144" y="20" font-family="Consolas, monospace" font-weight="bold">mylabelme</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="36" viewBox="0 0 206 36" role="img" aria-label="标注工具 · mylabelme">
+  <style>
+    .bg-l{fill:#f9f7fd}.bg-r{fill:#f1ecfb}.frame{stroke:#b4a4d4}.sep{stroke:#c6bae0}
+    .accent{stroke:#7e5cc9}.accent-f{fill:#7e5cc9}.lbl{fill:#3b3159}.val{fill:#6340b5}.idx{fill:#8a78b0}
+    @media(prefers-color-scheme:dark){
+      .bg-l{fill:#181524}.bg-r{fill:#221c35}.frame{stroke:#4a3c6e}.sep{stroke:#3f335e}
+      .accent{stroke:#b794f4}.accent-f{fill:#b794f4}.lbl{fill:#e2dbf5}.val{fill:#cbb2ff}.idx{fill:#9581bf}
+    }
+  </style>
+  <path class="bg-l" d="M7 1.5H105V34.5H1.5V7Z"/>
+  <path class="bg-r" d="M105 1.5H204.5V29L199 34.5H105Z"/>
+  <path class="frame" fill="none" stroke-width="1" d="M7 1.5H204.5V29L199 34.5H1.5V7Z"/>
+  <path class="sep" stroke-width="1" stroke-dasharray="2 2" d="M105 5V31"/>
+  <path class="accent" fill="none" stroke-width="1.6" stroke-linecap="square" d="M1.5 11.5V7L7 1.5H13.5 M197.5 1.5H204.5V8.5 M204.5 24.5V29L199 34.5H192.5 M8.5 34.5H1.5V27.5"/>
+  <path class="accent" transform="translate(13 8.5)" stroke-width="1.4" fill="none" stroke-linejoin="round" d="M2 7V2H7 M11 2H16V7 M16 11V16H11 M7 16H2V11 M6 6H12V12H6Z"/>
+  <text class="lbl" x="66" y="22" text-anchor="middle" font-size="12.5" font-weight="600" font-family="Microsoft YaHei, Segoe UI, sans-serif">标注工具</text>
+  <circle class="accent-f" cx="115" cy="18" r="2.3">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.8s" begin="-0.9s" repeatCount="indefinite"/>
+  </circle>
+  <text class="val" x="159" y="22.2" text-anchor="middle" font-size="12.5" font-weight="700" font-family="Consolas, Cascadia Mono, monospace">mylabelme</text>
+  <text class="idx" x="198" y="10" text-anchor="end" font-size="6.5" font-family="Consolas, monospace" opacity="0.7">02</text>
+</svg>
