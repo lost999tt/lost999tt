@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="103" height="26" viewBox="0 0 103 26" role="img" aria-label="CAE / FEM">
+  <rect x="0.5" y="0.5" width="102" height="25" rx="6" fill="#f5f3ff" stroke="#8b5cf6" stroke-opacity="0.28"/>
+  <g transform="translate(8,5)"><polygon points="8,1.8 14,12.8 2,12.8" fill="#8b5cf6" opacity=".18" stroke="#7c3aed" stroke-width="1.4"/><path d="M8 1.8L8 12.8M5 7.3h6" stroke="#7c3aed" stroke-width="1.1"/></g>
+  <text x="28" y="17.2" fill="#5b21b6" font-family="Segoe UI, -apple-system, Microsoft YaHei, sans-serif" font-size="12" font-weight="600">CAE / FEM</text>
+</svg>

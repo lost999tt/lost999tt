@@ -1,0 +1,26 @@
+name: Update Today calendar
+on:
+  schedule:
+    - cron: "17 16 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: profile-days
+  cancel-in-progress: false
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Draw and save today's date
+        run: |
+          python3 .github/scripts/days.py
+          git add -- assets/days.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "更新今日日历小人" -- assets/days.svg
+          git push origin HEAD:main

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="30" viewBox="0 0 192 30">
+ <rect x="1" y="1" width="190" height="28" rx="4" fill="#5276ad"/>
+ <path fill="#404052" d="M5 1H96V29H5Q1 29 1 25V5Q1 1 5 1Z"/>
+ <path transform="translate(10 6)" stroke="white" stroke-width="1.35" fill="none" stroke-linejoin="round" d="M1 2H7L9 4L11 2H17V15H11L9 17L7 15H1ZM9 4V16"/>
+ <g fill="#fff" text-anchor="middle" font-size="13"><text x="61" y="20" font-family="Microsoft YaHei, sans-serif">学习笔记</text><text x="144" y="20" font-family="Consolas, monospace" font-weight="bold">test.py</text></g></svg>
