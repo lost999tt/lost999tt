@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="66" height="26" viewBox="0 0 66 26" role="img" aria-label="Git">
-  <rect x="0.5" y="0.5" width="65" height="25" rx="6" fill="#fef2f2"/>
+  <rect x="0.5" y="0.5" width="65" height="25" rx="6" fill="#fef2f2" stroke="#ef4444" stroke-opacity="0.28"/>
   <g transform="translate(8,5)"><circle cx="5" cy="4" r="1.8" fill="#f05032"/><circle cx="5" cy="12" r="1.8" fill="#f05032"/><circle cx="11.5" cy="8" r="1.8" fill="#f05032"/><path d="M5 5.8v4.4M5 6c0 2 6.5 0 6.5 2" fill="none" stroke="#f05032" stroke-width="1.6"/></g>
   <text x="29" y="17.2" fill="#991b1b" font-family="Segoe UI, -apple-system, Microsoft YaHei, sans-serif" font-size="12" font-weight="600">Git</text>
 </svg>

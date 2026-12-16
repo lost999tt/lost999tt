@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="96" height="26" viewBox="0 0 96 26" role="img" aria-label="VS Code">
-  <rect x="0.5" y="0.5" width="95" height="25" rx="6" fill="#eff6ff"/>
+  <rect x="0.5" y="0.5" width="95" height="25" rx="6" fill="#eff6ff" stroke="#3b82f6" stroke-opacity="0.28"/>
   <g transform="translate(8,5)"><path d="M11.5 2L5 8l6.5 6 2.5-1.2V3.2z" fill="#007acc"/><path d="M2.2 5.4l3 2.6-3 2.6" fill="none" stroke="#007acc" stroke-width="1.8" stroke-linecap="round"/></g>
   <text x="29" y="17.2" fill="#1e40af" font-family="Segoe UI, -apple-system, Microsoft YaHei, sans-serif" font-size="12" font-weight="600">VS Code</text>
 </svg>
